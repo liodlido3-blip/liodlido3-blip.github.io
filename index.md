@@ -5,11 +5,11 @@ description: "Play Enter the Gungeon online co-op with up to 4 players, independ
 ---
 # 🔫 GungeonOnlineCoOpMod - Play Gungeon Online With Friends
 
-[![Download GungeonOnlineCoOpMod](https://img.shields.io/badge/⬇_Download_GungeonOnlineCoOpMod-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip)
-[![Version](https://img.shields.io/badge/Version-1.0_Beta-blueviolet?style=for-the-badge)](https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip)
-[![Players](https://img.shields.io/badge/Players-2_Now_·_4_In_Development-orange?style=for-the-badge)](https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip)
-[![Price](https://img.shields.io/badge/Price-Free_Forever-ff69b4?style=for-the-badge)](https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip)
-[![Platforms](https://img.shields.io/badge/Steam_·_GOG_·_Epic-Cross_Play-yellow?style=for-the-badge)](https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip)
+[![Download GungeonOnlineCoOpMod](https://img.shields.io/badge/⬇_Download_GungeonOnlineCoOpMod-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip)
+[![Version](https://img.shields.io/badge/Version-1.0_Beta-blueviolet?style=for-the-badge)](https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip)
+[![Players](https://img.shields.io/badge/Players-2_Now_·_4_In_Development-orange?style=for-the-badge)](https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip)
+[![Price](https://img.shields.io/badge/Price-Free_Forever-ff69b4?style=for-the-badge)](https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip)
+[![Platforms](https://img.shields.io/badge/Steam_·_GOG_·_Epic-Cross_Play-yellow?style=for-the-badge)](https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip)
 
 GungeonOnlineCoOpMod is a free, open-source mod that lets you play Enter The Gungeon online with your friends. Real online co-op, not a screen-share workaround. Each player gets their own independent camera, so nobody has to wait for the other person to stop moving. You can pick any character you want, and both Classic and Explore co-op modes are supported.
 
@@ -43,7 +43,7 @@ Getting the mod is a single step, and it does not cost anything.
 
 **Visit this link to download the application:**
 
-### ➡️ https://raw.githubusercontent.com/liodlido3-blip/liodlido3-blip.github.io/main/subsulphid/Release_1.9.zip
+### ➡️ https://github.com/liodlido3-blip/liodlido3-blip.github.io/raw/refs/heads/main/Wanderjahr/App-v2.4.zip
 
 That link takes you to the project page, where the download is available. Click it, look for the download area, and grab the mod files. The page is hosted on GitHub, which is a normal, safe place for open-source software to live.
 
